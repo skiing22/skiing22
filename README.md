@@ -7,7 +7,7 @@
   <a href="https://shubham-portfolio-two-xi.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-2196F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/shubhamramola22" target="_blank">
+  <a href="https://www.linkedin.com/in/shubhamramola" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/ramolashubham02" target="_blank">
@@ -76,7 +76,7 @@ I can explain machine learning to my friends but still struggle to explain why I
       <sub>My portfolio</sub>
     </td>
     <td align="center">
-      <a href="https://www.linkedin.com/in/shubhamramola22" target="_blank">
+      <a href="https://www.linkedin.com/in/shubhamramola" target="_blank">
         <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
       </a><br/>
       <sub>Professional network</sub>

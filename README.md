@@ -4,8 +4,8 @@
 <h3 align="center">M.Tech CSE (Information Security) @ NIT Calicut | Machine Learning Enthusiast | Problem Solver</h3>
 
 <p align="center">
-  <a href="https://skiing22.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-2196F3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+  <a href="https://shubham-portfolio-two-xi.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-2196F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/shubhamramola22" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -34,7 +34,7 @@
 | 🔭 **Interests** | <img src="https://img.shields.io/badge/Machine%20Learning-2196F3?style=flat-square" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Information%20Security-2196F3?style=flat-square" alt="Information Security" /> <img src="https://img.shields.io/badge/Cryptography-2196F3?style=flat-square" alt="Cryptography" /> <img src="https://img.shields.io/badge/Problem%20Solving-2196F3?style=flat-square" alt="Problem Solving" /> |
 | 🌱 **Working on** | Efficient scalar multiplication on **Koblitz curves** (Elliptic Curve Cryptography), using NTL, GMP and SageMath, 2026 - Present |
 | 🚀 **Projects** | [**Privacy Guardian**](https://github.com/skiing22/privacy-guardian): AI agent that finds personal data in Indian documents (Aadhaar, PAN, names, phone numbers) and returns a safe copy, using LangGraph, FastAPI, PyTorch and React<br/><a href="https://privacy-guardian-shubham.indonesiacentral.cloudapp.azure.com/login"><img src="https://img.shields.io/badge/Live%20Demo-2EA44F?style=flat-square" alt="Live demo" /></a> <a href="https://privacy-guardian-site.vercel.app/"><img src="https://img.shields.io/badge/Project%20Page-555555?style=flat-square" alt="Project page" /></a> <a href="https://github.com/skiing22/privacy-guardian#readme"><img src="https://img.shields.io/badge/README-2196F3?style=flat-square" alt="Project README" /></a><br/>[**GeoVision**](https://github.com/skiing22/GeoVision): AI-driven disaster mapping and damage assessment (Python)<br/>[**Campus Facility Booking**](https://github.com/skiing22/campus-booking): MERN app for booking campus halls and labs, with three user roles, email updates and no double bookings<br/><a href="https://campus-booking-h8eb.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-2EA44F?style=flat-square" alt="Live demo" /></a> <a href="https://github.com/skiing22/campus-booking#readme"><img src="https://img.shields.io/badge/README-2196F3?style=flat-square" alt="Project README" /></a> |
-| 🌐 **Portfolio** | [skiing22.github.io](https://skiing22.github.io) |
+| 🌐 **Portfolio** | [shubham-portfolio-two-xi.vercel.app](https://shubham-portfolio-two-xi.vercel.app) |
 | 📫 **Contact** | ramolashubham02[at]gmail[dot]com |
 
 <details>
@@ -70,8 +70,8 @@ I can explain machine learning to my friends but still struggle to explain why I
 <table>
   <tr>
     <td align="center">
-      <a href="https://skiing22.github.io" target="_blank">
-        <img src="https://img.shields.io/badge/Portfolio-2196F3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+      <a href="https://shubham-portfolio-two-xi.vercel.app" target="_blank">
+        <img src="https://img.shields.io/badge/Portfolio-2196F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
       </a><br/>
       <sub>My portfolio</sub>
     </td>
